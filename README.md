@@ -22,7 +22,9 @@ This project turns raw historical stock data into an interactive visual reasonin
 📄 **Read the original paper here:**  
 [Prismatic: Interactive Multi-View Cluster Analysis of Concept Stocks](./Prismatic_Interactive_Multi-View_Cluster_Analysis_of_Concept_Stocks%20(5).pdf)
 
+
 ## Problem Statement
+
 
 Basic financial dashboards are good at showing what happened to a stock, but they often fail to explain how stock clusters behave together and whether those qualitative & quantitative relationships are meaningful.
 A financial analyst, portfolio researcher, or data-driven investor may need to answer questions such as:
